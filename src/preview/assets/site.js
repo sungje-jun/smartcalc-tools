@@ -153,8 +153,18 @@
       }
 
       if (PREVIEW && !/^https?:/.test(endpoint)) {
+        /* no server on the preview host: hand the request to the visitor's mail app,
+           addressed to the studio, so nothing is lost and nothing is stored elsewhere */
+        var body = [
+          "회사명: " + company,
+          "담당자: " + (name || "-"),
+          "이메일: " + email,
+          "페이지: " + location.href
+        ].join("\n");
+        location.href = "mailto:sungje5575@gmail.com?subject=" +
+          encodeURIComponent("[사전 신청] " + company) + "&body=" + encodeURIComponent(body);
         submitBtn.disabled = false;
-        say("프리뷰 모드입니다 — 접수 서버가 연결되지 않아 실제로 저장되지 않았습니다. 라이브에서는 이 자리로 접수됩니다.", true);
+        say("메일 앱이 열립니다. 보내기를 누르시면 접수됩니다. (프리뷰 모드 — 서버 저장은 출시 후 연결됩니다)", false);
         return;
       }
 
