@@ -250,8 +250,8 @@ section { position: relative; }
 .hero h1 em::after {
   content: "";
   position: absolute;
-  left: 0; right: 0; bottom: .06em;
-  height: .09em;
+  left: 0; right: 0; bottom: -.02em;
+  height: .085em;
   background: var(--accent);
   opacity: .85;
 }
