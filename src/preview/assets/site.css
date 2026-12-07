@@ -317,6 +317,37 @@ section { position: relative; }
 }
 .btn-light:hover { background: transparent; color: var(--on-dark); }
 
+.hero-index {
+  border-top: 1px solid var(--line);
+  align-self: end;
+}
+.hero-index a {
+  display: grid;
+  grid-template-columns: 2.4rem minmax(0, 1fr) 1rem;
+  align-items: baseline;
+  gap: 10px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line-soft);
+  color: var(--ink-2);
+  transition: color .2s var(--ease), padding-left .25s var(--ease);
+}
+.hero-index a:hover { color: var(--ink); padding-left: 6px; }
+.hero-index .hi-num {
+  font-family: var(--mono);
+  font-size: 10.5px;
+  letter-spacing: .1em;
+  color: var(--muted);
+}
+.hero-index .hi-name { font-size: 15px; letter-spacing: -0.015em; }
+.hero-index .hi-go {
+  font-family: var(--mono);
+  font-size: 13px;
+  color: var(--muted);
+  text-align: right;
+  transition: color .2s var(--ease);
+}
+.hero-index a:hover .hi-go { color: var(--accent); }
+
 /* facts strip */
 .facts {
   display: grid;
@@ -909,6 +940,7 @@ html[data-lang] .rv { transition-delay: 0s; }
 /* ---- responsive ---- */
 @media (max-width: 1040px) {
   .hero-grid { grid-template-columns: 1fr; }
+  .hero-index { display: none; }
   .hero-copy { max-width: 46rem; }
   .row { grid-template-columns: 3.2rem minmax(0, 1fr) 1.5rem; }
   .row p { grid-column: 2 / 3; }
