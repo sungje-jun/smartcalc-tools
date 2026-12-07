@@ -1,0 +1,10 @@
+# sjaistudio.com — company pages replace the old home.
+# Old policy and info URLs keep working through 301s.
+/ko/                  /            301
+/ko/about/            /company/    301
+/ko/contact/          /company/    301
+/ko/privacy-policy/   /privacy/    301
+/ko/terms/            /terms/      301
+/about/               /company/    301
+/contact/             /company/    301
+/privacy-policy/      /privacy/    301

@@ -1,0 +1,9 @@
+# sjaistudio.com
+User-agent: *
+Allow: /
+
+# AI crawlers may read the public pages; nothing here is private.
+User-agent: GPTBot
+Allow: /
+
+Sitemap: https://sjaistudio.com/sitemap.xml

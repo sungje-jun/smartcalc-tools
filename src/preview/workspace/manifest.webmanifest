@@ -1,0 +1,16 @@
+{
+  "name": "SJ Workspace — 업무 지시 워크스페이스",
+  "short_name": "SJ Workspace",
+  "description": "본사·관리자·현장 3단의 지시·확인·보고·자동 일지. 준비 중인 서비스의 바로 가기.",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f5f0",
+  "theme_color": "#f7f5f0",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
