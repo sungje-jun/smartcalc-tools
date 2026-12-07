@@ -211,10 +211,13 @@
         });
         return;
       }
+      var hintEn = document.getElementById("install-hint-text-en");
       if (isIOS) {
         if (hintText) hintText.innerHTML = 'Safari 아래쪽의 <strong>공유</strong> 버튼을 누르고 <strong>홈 화면에 추가</strong>를 고르세요.';
+        if (hintEn) hintEn.innerHTML = 'In Safari, tap <strong>Share</strong> at the bottom and choose <strong>Add to Home Screen</strong>.';
       } else {
         if (hintText) hintText.innerHTML = '이 브라우저는 설치를 직접 요청할 수 없습니다. 주소창 오른쪽의 설치 아이콘이나 메뉴의 <strong>앱 설치</strong>를 이용하세요.';
+        if (hintEn) hintEn.innerHTML = 'This browser cannot open the install prompt. Use the install icon at the right of the address bar, or <strong>Install app</strong> in the menu.';
       }
       if (hint) hint.classList.toggle("is-open");
     });
